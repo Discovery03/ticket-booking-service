@@ -1,0 +1,9 @@
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
+*.log
+day1/
+day2/
+day3/
+day4/
